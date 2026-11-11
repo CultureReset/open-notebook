@@ -1,3 +1,14 @@
+> **CultureReset fork of [lfnovo/open-notebook](https://github.com/lfnovo/open-notebook).** An Open Source implementation of Notebook LM with more flexibility and features.
+>
+> - **Why it is here:** Saved as a reference while building NODE's agents, memory and tools.
+> - **Does anything run from it:** No.
+> - **Changes:** The default branch has no CultureReset commits; it is upstream as of the last sync.
+> - **License:** MIT, from upstream. For updates and issues, use [upstream](https://github.com/lfnovo/open-notebook).
+>
+> The upstream README follows unchanged.
+
+---
+
 <a id="readme-top"></a>
 
 <!-- [![Contributors][contributors-shield]][contributors-url] -->
